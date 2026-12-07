@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Registration Form – RUET ETE</title>
+</head>
+<body>
+
+  <center>
+    <h2>Rajshahi University of Engineering &amp; Technology</h2>
+    <h3>Department of Electronics &amp; Telecommunication Engineering</h3>
+    <h3><b>Course Registration Form &ndash; ODD Semester (23 Series)</b></h3>
+  </center>
+
+  <hr>
+
+  <form action="#" method="post">
+
+    <h3><b>1. Student Information</b></h3>
+    <table border="1" cellspacing="0" cellpadding="8" width="100%">
+      <tr>
+        <td width="25%"><b>Student Name:</b></td>
+        <td width="25%">
+          <input type="text" name="student_name" placeholder="Enter full name" required>
+        </td>
+        <td width="25%"><b>Student Roll / ID:</b></td>
+        <td width="25%">
+          <input type="text" name="student_id" placeholder="e.g., 23040XX" required>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Series / Batch:</b></td>
+        <td>
+          <select name="series" required>
+            <option value="">-- Select Series --</option>
+            <option value="23 Series" selected>23 Series</option>
+            <option value="22 Series">22 Series</option>
+            <option value="21 Series">21 Series</option>
+            <option value="20 Series">20 Series</option>
+          </select>
+        </td>
+        <td><b>Semester:</b></td>
+        <td>
+          <select name="semester" required>
+            <option value="">-- Select Semester --</option>
+            <option value="1st Year Odd">1st Year Odd</option>
+            <option value="1st Year Even">1st Year Even</option>
+            <option value="2nd Year Odd">2nd Year Odd</option>
+            <option value="2nd Year Even">2nd Year Even</option>
+            <option value="3rd Year Odd" selected>3rd Year Odd</option>
+            <option value="3rd Year Even">3rd Year Even</option>
+            <option value="4th Year Odd">4th Year Odd</option>
+            <option value="4th Year Even">4th Year Even</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Department:</b></td>
+        <td>
+          <select name="department" required>
+            <option value="ETE" selected>Electronics &amp; Telecommunication Engineering (ETE)</option>
+            <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+            <option value="EEE">Electrical &amp; Electronic Engineering (EEE)</option>
+            <option value="ECE">Electrical &amp; Computer Engineering (ECE)</option>
+          </select>
+        </td>
+        <td><b>Previous CGPA:</b></td>
+        <td>
+          <input type="number" name="cgpa" step="0.01" min="0.00" max="4.00" placeholder="e.g., 3.50" required>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Email Address:</b></td>
+        <td>
+          <input type="email" name="email" placeholder="student@example.com" required>
+        </td>
+        <td><b>Phone Number:</b></td>
+        <td>
+          <input type="tel" name="phone" placeholder="01XXXXXXXXX" required>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Hall Name:</b></td>
+        <td>
+          <select name="hall" required>
+            <option value="">-- Select Hall --</option>
+            <option value="Deshratna Sheikh Hasina Hall">Deshratna Sheikh Hasina Hall</option>
+            <option value="Shaheed President Ziaur Rahman Hall">Shaheed President Ziaur Rahman Hall</option>
+            <option value="Shaheed Shahidul Islam Hall">Shaheed Shahidul Islam Hall</option>
+            <option value="Bangabandhu Sheikh Mujibur Rahman Hall">Bangabandhu Sheikh Mujibur Rahman Hall</option>
+            <option value="A.K. Fazlul Haque Hall">A.K. Fazlul Haque Hall</option>
+            <option value="Non-Residential">Non-Residential</option>
+          </select>
+        </td>
+        <td><b>Registration Type:</b></td>
+        <td>
+          <input type="radio" name="reg_type" value="Regular" checked> Regular
+          <input type="radio" name="reg_type" value="Retake / Backlog"> Retake / Backlog
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <h3><b>2. Theory &amp; Lab Courses Selection</b></h3>
+    <table border="1" cellspacing="0" cellpadding="8" width="100%">
+      <thead>
+        <tr align="center">
+          <th width="8%">Select</th>
+          <th width="14%">Course Code</th>
+          <th width="34%">Course Title</th>
+          <th width="12%">Type</th>
+          <th width="32%">Assigned Faculty</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3111" checked>
+          </td>
+          <td align="center"><b>ETE 3111</b></td>
+          <td>Digital Communication</td>
+          <td align="center">Theory</td>
+          <td>Sharaf Tasnim</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3112" checked>
+          </td>
+          <td align="center"><b>ETE 3112</b></td>
+          <td>Communication Lab</td>
+          <td align="center">Lab</td>
+          <td>Sharaf Tasnim</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3113" checked>
+          </td>
+          <td align="center"><b>ETE 3113</b></td>
+          <td>Microwave Engineering</td>
+          <td align="center">Theory</td>
+          <td>Dr. Md. Yeakub Ali / Sharaf Tasnim</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3114" checked>
+          </td>
+          <td align="center"><b>ETE 3114</b></td>
+          <td>Antenna Lab</td>
+          <td align="center">Lab</td>
+          <td>Dr. Md. Yeakub Ali</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3115" checked>
+          </td>
+          <td align="center"><b>ETE 3115</b></td>
+          <td>Numerical Methods in Engineering</td>
+          <td align="center">Theory</td>
+          <td>Hasan Sarker</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3116" checked>
+          </td>
+          <td align="center"><b>ETE 3116</b></td>
+          <td>Computer Lab</td>
+          <td align="center">Lab</td>
+          <td>Hasan Sarker / Farzana Akter</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3117" checked>
+          </td>
+          <td align="center"><b>ETE 3117</b></td>
+          <td>Control System</td>
+          <td align="center">Theory</td>
+          <td>Farzana Akter</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="ETE 3118" checked>
+          </td>
+          <td align="center"><b>ETE 3118</b></td>
+          <td>DSP Lab</td>
+          <td align="center">Lab</td>
+          <td>Hasan Sarker / Farzana Akter</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="EEE 3153" checked>
+          </td>
+          <td align="center"><b>EEE 3153</b></td>
+          <td>Power System</td>
+          <td align="center">Theory</td>
+          <td>Md. Mahmudul Hasan</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="EEE 3154" checked>
+          </td>
+          <td align="center"><b>EEE 3154</b></td>
+          <td>DSP Lab</td>
+          <td align="center">Lab</td>
+          <td>Md. Mahmudul Hasan</td>
+        </tr>
+        <tr>
+          <td align="center">
+            <input type="checkbox" name="courses" value="CSE 3154" checked>
+          </td>
+          <td align="center"><b>CSE 3154</b></td>
+          <td>Computer Lab (Web Programming)</td>
+          <td align="center">Lab</td>
+          <td>Md. Rakibul Islam</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br>
+
+    <h3><b>3. Additional Information &amp; Declaration</b></h3>
+    <table border="1" cellspacing="0" cellpadding="8" width="100%">
+      <tr>
+        <td width="25%"><b>Advisor Name:</b></td>
+        <td width="25%">
+          <select name="advisor">
+            <option value="">-- Select Advisor --</option>
+            <option value="Dr. Md. Yeakub Ali">Dr. Md. Yeakub Ali</option>
+            <option value="Sharaf Tasnim">Sharaf Tasnim</option>
+            <option value="Hasan Sarker">Hasan Sarker</option>
+            <option value="Farzana Akter">Farzana Akter</option>
+            <option value="Md. Mahmudul Hasan">Md. Mahmudul Hasan</option>
+          </select>
+        </td>
+        <td width="25%"><b>Payment Receipt No.:</b></td>
+        <td width="25%">
+          <input type="text" name="receipt_no" placeholder="Enter bank/payment receipt no.">
+        </td>
+      </tr>
+      <tr>
+        <td><b>Registration Date:</b></td>
+        <td>
+          <input type="date" name="reg_date">
+        </td>
+        <td><b>Remarks / Retake Note:</b></td>
+        <td>
+          <input type="text" name="remarks" placeholder="Optional notes">
+        </td>
+      </tr>
+      <tr>
+        <td colspan="4">
+          <input type="checkbox" name="declaration" value="agreed" required>
+          <b>I hereby declare that the information and selected courses provided above are accurate and complete.</b>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <center>
+      <input type="submit" value="Submit Registration">
+      <input type="reset" value="Reset Form">
+    </center>
+
+  </form>
+
+</body>
+</html>
