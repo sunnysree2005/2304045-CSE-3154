@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Routine – ODD Semester (23 Series)</title>
+</head>
+<body>
+
+  <center>
+    <h2>Rajshahi University of Engineering &amp; Technology</h2>
+    <h3>Department of Electronics &amp; Telecommunication Engineering</h3>
+    <h3><b>Class Routine &ndash; ODD Semester (23 Series)</b></h3>
+  </center>
+
+  <table border="1" cellspacing="0" cellpadding="8" width="100%" align="center">
+    <thead>
+      <tr align="center">
+        <th width="10%">DAY</th>
+        <th width="10%">1st<br><small>8:00 &ndash; 8:50</small></th>
+        <th width="10%">2nd<br><small>8:50 &ndash; 9:40</small></th>
+        <th width="10%">3rd<br><small>9:40 &ndash; 10:30</small></th>
+        <th width="10%">4th<br><small>10:50 &ndash; 11:40</small></th>
+        <th width="10%">5th<br><small>11:40 &ndash; 12:30</small></th>
+        <th width="10%">6th<br><small>12:30 &ndash; 1:20</small></th>
+        <th width="10%">7th<br><small>2:30 &ndash; 3:20</small></th>
+        <th width="10%">8th<br><small>3:20 &ndash; 4:10</small></th>
+        <th width="10%">9th<br><small>4:10 &ndash; 5:00</small></th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <!-- SATURDAY -->
+      <tr align="center">
+        <th>SATURDAY</th>
+        <td colspan="3">
+          <b>Communication Lab<br>
+          ETE 3112</b><br>
+          <small>Sharaf Tasnim</small>
+        </td>
+        <td>
+          <b>ETE 3115<br>
+          (Numerical<br>
+          Methods in<br>
+          Engineering)</b><br>
+          <small>R301<br>
+          Hasan Sarker</small>
+        </td>
+        <td>
+          <b>ETE 3117<br>
+          (Control<br>
+          System)</b><br>
+          <small>R301<br>
+          Farzana Akter</small>
+        </td>
+        <td>
+          <b>ETE 3113<br>
+          (Microwave<br>
+          Engineering)</b><br>
+          <small>R301<br>
+          Dr. Md. Yeakub Ali<br>
+          / Sharaf Tasnim</small>
+        </td>
+        <td colspan="3">
+          <b>Antenna Lab<br>
+          ETE 3114</b><br>
+          <small>Dr. Md. Yeakub Ali</small>
+        </td>
+      </tr>
+
+      <!-- SUNDAY -->
+      <tr align="center">
+        <th>SUNDAY</th>
+        <td>
+          <b>ETE 3113<br>
+          (Microwave<br>
+          Engineering)</b><br>
+          <small>R302<br>
+          Dr. Md. Yeakub Ali<br>
+          / Sharaf Tasnim</small>
+        </td>
+        <td>
+          <b>EEE 3153<br>
+          (Power<br>
+          System)</b><br>
+          <small>R302<br>
+          Md. Mahmudul<br>
+          Hasan</small>
+        </td>
+        <td>
+          <b>ETE 3111<br>
+          (Digital<br>
+          Communication)</b><br>
+          <small>R302<br>
+          Sharaf Tasnim</small>
+        </td>
+        <td colspan="3">
+          <b>Computer Lab / DSP Lab<br>
+          ETE 3116 / ETE 3118</b><br>
+          <small>Hasan Sarker / Farzana Akter</small>
+        </td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+
+      <!-- MONDAY -->
+      <tr align="center">
+        <th>MONDAY</th>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>
+          <b>ETE 3111<br>
+          (Digital<br>
+          Communication)</b><br>
+          <small>R302<br>
+          Sharaf Tasnim</small>
+        </td>
+        <td>
+          <b>ETE 3115<br>
+          (Numerical<br>
+          Methods in<br>
+          Engineering)</b><br>
+          <small>R302<br>
+          Hasan Sarker</small>
+        </td>
+        <td>
+          <b>EEE 3153<br>
+          (Power System)</b><br>
+          <small>R302<br>
+          Md. Mahmudul<br>
+          Hasan</small>
+        </td>
+        <td colspan="3">&nbsp;</td>
+      </tr>
+
+      <!-- TUESDAY -->
+      <tr align="center">
+        <th>TUESDAY</th>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>
+          <b>ETE 3115<br>
+          (Numerical<br>
+          Methods in<br>
+          Engineering)</b><br>
+          <small>R304<br>
+          Hasan Sarker</small>
+        </td>
+        <td>
+          <b>ETE 3111<br>
+          (Digital<br>
+          Communication)</b><br>
+          <small>R304<br>
+          Sharaf Tasnim</small>
+        </td>
+        <td>
+          <b>ETE 3117<br>
+          (Control<br>
+          System)</b><br>
+          <small>R304<br>
+          Farzana Akter</small>
+        </td>
+        <td colspan="3">
+          <b>Computer Lab<br>
+          CSE 3154<br>
+          (Web Programming)</b><br>
+          <small>Md. Rakibul Islam</small>
+        </td>
+      </tr>
+
+      <!-- WEDNESDAY -->
+      <tr align="center">
+        <th>WEDNESDAY</th>
+        <td colspan="3">
+          <b>DSP Lab<br>
+          EEE 3154</b><br>
+          <small>Md. Mahmudul Hasan</small>
+        </td>
+        <td>
+          <b>ETE 3117<br>
+          (Control<br>
+          System)</b><br>
+          <small>R303<br>
+          Farzana Akter</small>
+        </td>
+        <td>
+          <b>EEE 3153<br>
+          (Power System)</b><br>
+          <small>R303<br>
+          Md. Mahmudul Hasan</small>
+        </td>
+        <td>
+          <b>ETE 3113<br>
+          (Microwave<br>
+          Engineering)</b><br>
+          <small>R303<br>
+          Dr. Md. Yeakub Ali<br>
+          / Sharaf Tasnim</small>
+        </td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+      </tr>
+    </tbody>
+  </table>
+  <br>
+</body>
+</html>
