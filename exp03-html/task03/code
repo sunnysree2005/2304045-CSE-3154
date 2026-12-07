@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hall Allotment Form – RUET</title>
+</head>
+<body>
+
+  <center>
+    <h2>Rajshahi University of Engineering &amp; Technology</h2>
+    <h3>Office of the Director of Students' Welfare (DSW)</h3>
+    <h3><b>Residential Hall Allotment Form</b></h3>
+  </center>
+
+  <hr>
+
+  <form action="#" method="post">
+
+    <h3><b>1. Student Information</b></h3>
+    <table border="1" cellspacing="0" cellpadding="8" width="100%">
+      <tr>
+        <td width="25%"><b>Student Name:</b></td>
+        <td width="25%">
+          <input type="text" name="student_name" placeholder="Enter full name" required>
+        </td>
+        <td width="25%"><b>Student Roll / ID:</b></td>
+        <td width="25%">
+          <input type="text" name="student_id" placeholder="e.g., 23040XX" required>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Gender:</b></td>
+        <td>
+          <input type="radio" name="gender" value="Male" required> Male
+          <input type="radio" name="gender" value="Female" required> Female
+        </td>
+        <td><b>Series / Batch:</b></td>
+        <td>
+          <select name="series" required>
+            <option value="">-- Select Series --</option>
+            <option value="23 Series" selected>23 Series</option>
+            <option value="22 Series">22 Series</option>
+            <option value="21 Series">21 Series</option>
+            <option value="20 Series">20 Series</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Department:</b></td>
+        <td>
+          <select name="department" required>
+            <option value="ETE" selected>Electronics &amp; Telecommunication Engineering (ETE)</option>
+            <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+            <option value="EEE">Electrical &amp; Electronic Engineering (EEE)</option>
+            <option value="ECE">Electrical &amp; Computer Engineering (ECE)</option>
+            <option value="ME">Mechanical Engineering (ME)</option>
+            <option value="CE">Civil Engineering (CE)</option>
+            <option value="URP">Urban &amp; Regional Planning (URP)</option>
+            <option value="Arch">Architecture (Arch)</option>
+          </select>
+        </td>
+        <td><b>Current CGPA / Merit Position:</b></td>
+        <td>
+          <input type="text" name="cgpa_merit" placeholder="e.g., 3.50 / Merit 45" required>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Email Address:</b></td>
+        <td>
+          <input type="email" name="email" placeholder="student@example.com" required>
+        </td>
+        <td><b>Phone Number:</b></td>
+        <td>
+          <input type="tel" name="phone" placeholder="01XXXXXXXXX" required>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Home District:</b></td>
+        <td>
+          <input type="text" name="home_district" placeholder="Enter home district" required>
+        </td>
+        <td><b>Guardian Phone Number:</b></td>
+        <td>
+          <input type="tel" name="guardian_phone" placeholder="01XXXXXXXXX" required>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <h3><b>2. Hall Allotment Selection (Male: 7 Halls | Female: 2 Halls)</b></h3>
+    <table border="1" cellspacing="0" cellpadding="8" width="100%">
+      <thead>
+        <tr align="center">
+          <th width="12%">Select</th>
+          <th width="48%">Hall Name</th>
+          <th width="18%">Category</th>
+          <th width="22%">Preference Order</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 7 MALE HALLS -->
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Shaheed Shahidul Islam Hall" required></td>
+          <td><b>Shaheed Shahidul Islam Hall</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_shahidul">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Shaheed President Ziaur Rahman Hall"></td>
+          <td><b>Shaheed President Ziaur Rahman Hall</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_zia">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="A.K. Fazlul Haque Hall"></td>
+          <td><b>A.K. Fazlul Haque Hall</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_fazlul_haque">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Bangabandhu Sheikh Mujibur Rahman Hall"></td>
+          <td><b>Bangabandhu Sheikh Mujibur Rahman Hall</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_bangabandhu">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Shaheed Abdul Hamid Hall"></td>
+          <td><b>Shaheed Abdul Hamid Hall</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_hamid">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Tin Shed Hall"></td>
+          <td><b>Tin Shed Hall</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_tinshed">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Male Hall 7"></td>
+          <td><b>Male Hall 7 (Other / Extension Hall)</b></td>
+          <td align="center">Male</td>
+          <td align="center">
+            <select name="pref_male7">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+              <option value="3rd Choice">3rd Choice</option>
+            </select>
+          </td>
+        </tr>
+
+        <!-- 2 FEMALE HALLS -->
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Deshratna Sheikh Hasina Hall"></td>
+          <td><b>Deshratna Sheikh Hasina Hall</b></td>
+          <td align="center">Female</td>
+          <td align="center">
+            <select name="pref_hasina">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td align="center"><input type="radio" name="allotted_hall" value="Female Hall 2"></td>
+          <td><b>Female Hall 2 (Sufia Kamal / Ladies Hall)</b></td>
+          <td align="center">Female</td>
+          <td align="center">
+            <select name="pref_female2">
+              <option value="">-- Preference --</option>
+              <option value="1st Choice">1st Choice</option>
+              <option value="2nd Choice">2nd Choice</option>
+            </select>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br>
+
+    <h3><b>3. Room Allotment &amp; Declaration</b></h3>
+    <table border="1" cellspacing="0" cellpadding="8" width="100%">
+      <tr>
+        <td width="25%"><b>Room Number:</b></td>
+        <td width="25%">
+          <input type="text" name="room_no" placeholder="e.g., 305">
+        </td>
+        <td width="25%"><b>Seat / Bed Type:</b></td>
+        <td width="25%">
+          <select name="seat_type">
+            <option value="">-- Select Seat --</option>
+            <option value="Regular Seat">Regular Seat</option>
+            <option value="Attached Seat">Attached Seat</option>
+            <option value="Single / Special">Single / Special</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Allotment Date:</b></td>
+        <td>
+          <input type="date" name="allotment_date">
+        </td>
+        <td><b>Emergency / Medical Note:</b></td>
+        <td>
+          <input type="text" name="remarks" placeholder="Optional notes">
+        </td>
+      </tr>
+      <tr>
+        <td colspan="4">
+          <input type="checkbox" name="declaration" value="agreed" required>
+          <b>I agree to abide by all residential hall rules and regulations of RUET.</b>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <center>
+      <input type="submit" value="Submit Allotment">
+      <input type="reset" value="Reset Form">
+    </center>
+
+  </form>
+
+</body>
+</html>
